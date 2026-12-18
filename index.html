@@ -11,6 +11,7 @@
   <meta name="color-scheme" content="light dark">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="extras.css">
 </head>
 <body>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -25,8 +26,8 @@
         <div class="portrait"><img src="assets/avatar.jpg" width="460" height="460" alt="Portrait of Zezi Zeng" draggable="false"></div>
         <div class="who-text">
           <h1>Zezi Zeng</h1>
-          <p class="role">Master's student</p>
-          <p class="affil">Xi'an Jiaotong University</p>
+          <p class="role">Research Intern @ MSRA</p>
+          <p class="affil">Master’s student @ XJTU</p>
         </div>
       </div>
 
@@ -34,22 +35,20 @@
         <li>
           <a href="mailto:clarencestark.g@gmail.com">
             <svg viewBox="0 0 16 16" aria-hidden="true"><path fill-rule="evenodd" d="M1.75 2.5h12.5c.69 0 1.25.56 1.25 1.25v8.5c0 .69-.56 1.25-1.25 1.25H1.75C1.06 13.5.5 12.94.5 12.25v-8.5c0-.69.56-1.25 1.25-1.25ZM2 5.31V12h12V5.31L8.42 9.03a.75.75 0 0 1-.84 0L2 5.31ZM13.3 4H2.7L8 7.53 13.3 4Z"/></svg>
-            clarencestark.g@gmail.com
+            Email
           </a>
         </li>
-        <li>
-          <a href="https://github.com/ClarenceStark">
-            <svg aria-hidden="true"><use href="#i-github"/></svg>
-            GitHub
-          </a>
-        </li>
-      </ul>
+<li><a href="https://scholar.google.com/citations?user=U_fmH80AAAAJ&amp;hl=en"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M1 9 12 2l11 7-11 7z"/><path d="M5 13v5q7 6 14 0v-5l-7 5z"/></svg>Scholar</a></li>
+<li><a href="https://github.com/ClarenceStark"><svg aria-hidden="true" viewBox="0 0 16 16"><use href="#i-github"/></svg>GitHub</a></li>
+<li><a href="https://www.linkedin.com/in/zezizeng/"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M2 2h20v20H2zM5 9v10h3V9zm1.5-4.7A1.7 1.7 0 1 0 6.5 7.7 1.7 1.7 0 1 0 6.5 4.3zM10 9v10h3v-5.3c0-3.1 3.4-3 3.4 0V19h3v-6c0-4.8-4.3-5.4-6.4-3.1V9Z"/></svg>LinkedIn</a></li>
+<li><a href="https://x.com/zezizeng"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 2h6.4l5.2 7.1L19.7 2H22l-7.4 8.5L22.5 22h-6.4l-5.8-8L3.4 22H1l8.2-9.5zm3.3 1.8 11.6 16.4h2.3L7.5 3.8Z" fill-rule="evenodd"/></svg>@zezizeng</a></li>
+<li><a href="https://huggingface.co/clarence-stark"><img src="assets/logos/huggingface.svg" width="17" height="17" alt="">Hugging Face</a></li></ul>
 
       <nav class="toc" aria-label="On this page">
         <a href="#about" aria-current="true">About</a>
         <a href="#news">News</a>
         <a href="#research">Research</a>
-        <a href="#open-source">Open source</a>
+        <a href="#projects">Projects</a>
       </nav>
     </aside>
 
@@ -60,13 +59,12 @@
           <strong><span class="org"><img class="logo" src="assets/logos/xjtu.svg" width="252" height="252" alt="">Xi'an</span> Jiaotong University</strong>,
           advised by Prof. <a href="https://gr.xjtu.edu.cn/zhujh/">Jihua Zhu</a>. Before that, I received my bachelor's degree in Software Engineering from
           <strong><span class="org"><img class="logo" src="assets/logos/xjtu.svg" width="252" height="252" alt="">Xi'an</span> Jiaotong University</strong>,
-          having switched from Electrical Engineering out of a love for AI. I work on
-          <strong>LLM agents</strong>, especially <strong>agent harnesses</strong>, with a focus on harness
-          design and agent evaluation. My goal is to build the next generation of general-purpose agents.
-          I am also interested in embodied AI.
+          having switched from Electrical Engineering out of a love for AI.
+        </p>
+        <p class="bio">I build and study <strong>general-purpose agents</strong>. I created <a class="strong-link" href="#freehand"><img class="mark-inline" src="assets/logos/freehand-mark.svg" alt="">Freehand</a>, an open-source agent harness. My research focuses on harness design and agent evaluation. I am also interested in embodied AI.
         </p>
         <p class="bio">
-          I am currently doing research in the Visual Computing Group at
+          I am currently a research intern in the Visual Computing Group at
           <a class="strong-link" href="https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/"><span class="org"><img class="logo" src="assets/logos/microsoft-mark.svg" width="23" height="23" alt="">Microsoft</span> Research Asia</a>,
           mentored by <a href="https://www.microsoft.com/en-us/research/people/yifanyang/">Yifan Yang</a>.
         </p>
@@ -79,59 +77,50 @@
       <section id="news" class="hue-amber" aria-labelledby="news-h">
         <h2 id="news-h">News</h2>
         <ul class="news">
+          <li><time datetime="2026-12-11">2026.12.11</time><span><a class="strong-link" href="https://github.com/microsoft/FreeHand">Freehand</a> passed <a class="strong-link" href="https://microsoft.github.io/FreeHand/stargazers/">⭐ 10,000 stars</a> on GitHub.</span></li>
           <li>
             <time datetime="2026-12-02">2026.12.02</time>
-            <span><a class="strong-link" href="https://huggingface.co/papers/2612.02442">Freehand</a> hit <strong class="top"><svg class="crown" viewBox="0 0 24 24" aria-hidden="true"><path fill="#f5b400" d="M2.6 7.6a1.1 1.1 0 0 1 1.8-.9l4 3.3 2.7-5a1.1 1.1 0 0 1 1.9 0l2.7 5 4-3.3a1.1 1.1 0 0 1 1.8 1l-1.6 9.1H4.2L2.6 7.6Z"/><rect fill="#dc9800" x="4.2" y="18.2" width="15.6" height="2.6" rx="1.1"/></svg>#1</strong> on both <span class="org"><img class="logo" src="assets/logos/huggingface.svg" width="95" height="88" alt="">Hugging Face</span> Daily and Trending Papers!</span>
+            <span><a class="strong-link" href="https://huggingface.co/papers/2612.02442">Freehand</a> ranked <strong class="top"><svg class="crown" viewBox="0 0 24 24" aria-hidden="true"><path fill="#f5b400" d="M2.6 7.6a1.1 1.1 0 0 1 1.8-.9l4 3.3 2.7-5a1.1 1.1 0 0 1 1.9 0l2.7 5 4-3.3a1.1 1.1 0 0 1 1.8 1l-1.6 9.1H4.2L2.6 7.6Z"/><rect fill="#dc9800" x="4.2" y="18.2" width="15.6" height="2.6" rx="1.1"/></svg>#1</strong> on both <span class="org"><img class="logo" src="assets/logos/huggingface.svg" width="95" height="88" alt="">Hugging Face</span> Daily and Trending Papers!</span>
           </li>
-          <li>
-            <time datetime="2026-12-01">2026.12.01</time>
-            <span>Released <a class="strong-link" href="https://arxiv.org/abs/2612.02442">Freehand</a> as first author. It beats every model&rsquo;s first-party harness.</span>
-          </li>
-          <li>
-            <time datetime="2026-12-01">2026.12.01</time>
-            <span>Posted <a class="strong-link" href="https://arxiv.org/abs/2612.02431">EvalOpt</a> to arXiv, on evolving evaluators from human feedback.</span>
-          </li>
+          <li><time datetime="2026-12-01">2026.12.01</time><span>Our <a class="strong-link" href="https://arxiv.org/abs/2612.02442">Freehand paper</a> appeared on arXiv.</span></li>
           <li>
             <time datetime="2026-08">2026.08</time>
-            <span>Started research on agents at <a class="strong-link" href="https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/"><span class="org"><img class="logo" src="assets/logos/microsoft-mark.svg" width="23" height="23" alt="">Microsoft</span> Research Asia</a>.</span>
-          </li>
-        </ul>
+            <span>Started collaborating with the Visual Computing Group at <a class="strong-link" href="https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/"><span class="org"><img class="logo" src="assets/logos/microsoft-mark.svg" width="23" height="23" alt="">Microsoft</span> Research Asia</a>.</span>
+          </li></ul>
       </section>
 
       <section id="research" class="hue-blue" aria-labelledby="research-h">
         <h2 id="research-h">Research</h2>
 
-        <article class="entry">
+        <article class="entry" id="freehand">
           <h3><a href="https://arxiv.org/abs/2612.02442"><img class="mark-inline" src="assets/logos/freehand-mark.svg" width="191" height="265" alt="">Freehand: The Bitter Lesson Comes to Agent Harnesses</a></h3>
-          <p class="authors"><span class="me">Zezi Zeng</span>, Yuke Zhao, Muzhao Tian, Yifan Yang, Qi Dai, Bei Liu, Kai Qiu, Bohan Zhuang, Jihua Zhu, Chong Luo</p>
+          <p class="authors"><span class="me">Zezi Zeng</span>, Yuke Zhao, Muzhao Tian, Yifan Yang, Qi Dai, Bei Liu, Kai Qiu, Zhaoxin Luo, Ji Li, Rao Fu, Carlos Castro, Shengyu Fu, Bohan Zhuang, Jihua Zhu, Chong Luo</p>
           <p class="venue"><em>arXiv preprint</em>, 2026 &middot; <span class="me">First author</span></p>
           <p class="badges">
             <a class="badge" href="https://huggingface.co/papers/date/2026-12-02" aria-label="Number 1 on Hugging Face Daily Papers"><span class="k"><img src="assets/logos/huggingface.svg" width="95" height="88" alt="">Daily Papers</span><span class="v">#1</span></a>
             <a class="badge" href="https://huggingface.co/papers/2612.02442" aria-label="Number 1 on Hugging Face Trending Papers"><span class="k"><img src="assets/logos/huggingface.svg" width="95" height="88" alt="">Trending Papers</span><span class="v">#1</span></a>
           </p>
           <p class="tldr">
-            Freehand is a general-purpose harness built on one rule: give the model a shell, its own memory
-            and a meter, and let it decide everything else. It outscores the first-party harness of every
-            model in all 11 settings, by 5.1 points on average at 49% lower cost.
+            Freehand gives the model a shell, editable working memory and a resource meter. Across 11 frontier-model settings, it outscored the models’ own harnesses by 5.1 percentage points on average at 45% lower cost. Less capable models still benefited from more structure.
           </p>
           <div class="figs">
-            <a href="assets/freehand-architecture.png" aria-label="Open the architecture figure at full size">
-              <img src="assets/freehand-architecture.png" width="2400" height="820" loading="lazy"
+            <a href="assets/freehand-architecture.png" aria-label="Open the complete Freehand figure, beginning with architecture">
+              <img src="assets/freehand-architecture.png" width="1250" height="427" loading="lazy"
                    alt="Mainstream harnesses add detailed instructions, more than 20 preset tools, runtime reminders and auto-compaction at a fixed threshold. Freehand gives the model a runtime description of about 200 words, one bash tool with model-set timeouts, and memory that the model prunes itself.">
             </a>
-            <a href="assets/freehand-performance.png" aria-label="Open the performance figure at full size">
-              <img src="assets/freehand-performance.png" width="2400" height="781" loading="lazy"
-                   alt="Score against per-task cost, averaged over five benchmarks. With GPT-6-astra Freehand scores 62.8% at $3.45 per task, and with Claude Opus 5.5 it scores 63.6% at $3.00. Every other harness scores lower and costs more.">
+            <a href="assets/freehand-performance.png" aria-label="Open the complete Freehand figure, beginning with architecture and results">
+              <img src="assets/freehand-performance.png" width="1210" height="401" loading="lazy"
+                   alt="Paper v2, Figure 1. Freehand has the highest mean score and lowest mean cost on the five benchmarks in these frontier-model comparisons.">
             </a>
           </div>
           <p class="actions">
-            <a href="https://arxiv.org/abs/2612.02442"><svg aria-hidden="true"><use href="#i-arxiv"/></svg>Paper</a>
+            <a href="https://arxiv.org/abs/2612.02442v2"><svg aria-hidden="true"><use href="#i-arxiv"/></svg>Paper</a>
             <a href="https://github.com/microsoft/FreeHand"><svg aria-hidden="true"><use href="#i-github"/></svg>Code</a>
             <a href="https://microsoft.github.io/FreeHand/"><svg aria-hidden="true"><use href="#i-page"/></svg>Project page</a>
           </p>
         </article>
 
-        <article class="entry">
+        <article class="entry" id="evalopt">
           <h3><a href="https://arxiv.org/abs/2612.02431">EvalOpt: Evolving Evaluators for Open&#8209;Ended Tasks with Human Feedback</a></h3>
           <p class="authors">Muzhao Tian, Anzhe Cheng, <span class="me">Zezi Zeng</span>, Yifan Yang, Yan Li, Xin Gao, Zisu Huang, Jingwen Xu, Mingxi Cheng, Bei Liu, Kai Qiu, Qi Dai, Dong Chen, Yue Dong, Xiaoqing Zheng, Chong Luo</p>
           <p class="venue"><em>arXiv preprint</em>, 2026 &middot; <span class="me">Co-first author</span></p>
@@ -153,7 +142,7 @@
           </p>
         </article>
 
-        <article class="entry">
+        <article class="entry" id="bizgeneval">
           <h3><a href="https://arxiv.org/abs/2603.25732">BizGenEval: A Systematic Benchmark for Commercial Visual Content Generation</a></h3>
           <p class="authors">Yan Li, <span class="me">Zezi Zeng</span>, Ziwei Zhou, Xin Gao, Muzhao Tian, Yifan Yang, Mingxi Cheng, Qi Dai, Yuqing Yang, Lili Qiu, Zhendong Wang, Zhengyuan Yang, Xue Yang, Lijuan Wang, Ji Li, Chong Luo</p>
           <p class="venue"><em>arXiv preprint</em>, 2026 &middot; <span class="me">Co-first author</span></p>
@@ -176,8 +165,8 @@
         </article>
       </section>
 
-      <section id="open-source" class="hue-violet" aria-labelledby="oss-h">
-        <h2 id="oss-h">Open source</h2>
+      <section id="projects" class="hue-violet" aria-labelledby="oss-h">
+        <h2 id="oss-h">Projects</h2>
 
         <article class="entry entry-oss">
           <a class="oss-logo" href="https://github.com/microsoft/FreeHand" aria-label="Freehand on GitHub">
@@ -191,7 +180,7 @@
             <p class="tldr">An agent harness that leaves the decisions to the model.</p>
             <p class="by">
               <img src="assets/logos/microsoft.svg" width="801" height="175" alt="Microsoft">
-              <span>microsoft/FreeHand</span>
+              <span>microsoft/FreeHand</span><span class="counters"><a href="https://github.com/microsoft/FreeHand/stargazers" aria-label="12,877 stars" title="12,877 stars · Dec 17, 2026"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" width="16" height="16" stroke-linejoin="round" stroke-width="1.4"><path d="m8 1 2.15 4.42 4.85.71-3.5 3.42.83 4.84L8 12.1l-4.33 2.29.83-4.84L1 6.13l4.85-.71Z"/></svg>12,877</a><a href="https://github.com/microsoft/FreeHand/forks" aria-label="1,046 forks" title="1,046 forks · Dec 17, 2026"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" width="16" height="16" stroke-linejoin="round" stroke-width="1.4"><circle cx="3.5" cy="3" r="1.7"/><circle cx="12.5" cy="3" r="1.7"/><circle cx="8" cy="13" r="1.7"/><path d="M3.5 5v1q0 2 2 2h5q2 0 2-2V5M8 8v3"/></svg>1,046</a></span>
             </p>
             <p class="actions">
               <a href="https://github.com/microsoft/FreeHand"><svg aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
@@ -201,6 +190,24 @@
         </article>
 
         <article class="entry entry-oss">
+          <a class="oss-logo" href="https://github.com/microsoft/EvalOpt" aria-label="EvalOpt on GitHub">
+            <img class="mark" src="assets/logos/evalopt-mark.svg" width="64" height="64" alt="">
+            <span>EvalOpt</span>
+          </a>
+          <div class="entry-body">
+            <h3 class="sr-only">EvalOpt</h3>
+            <p class="tldr">Learning to evaluate open-ended tasks from human feedback.</p>
+            <p class="by">
+              <img src="assets/logos/microsoft.svg" width="801" height="175" alt="Microsoft">
+              <span>microsoft/EvalOpt</span><span class="counters"><a href="https://github.com/microsoft/EvalOpt/stargazers" aria-label="81 stars" title="81 stars · Dec 17, 2026"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" width="16" height="16" stroke-linejoin="round" stroke-width="1.4"><path d="m8 1 2.15 4.42 4.85.71-3.5 3.42.83 4.84L8 12.1l-4.33 2.29.83-4.84L1 6.13l4.85-.71Z"/></svg>81</a><a href="https://github.com/microsoft/EvalOpt/forks" aria-label="10 forks" title="10 forks · Dec 17, 2026"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" width="16" height="16" stroke-linejoin="round" stroke-width="1.4"><circle cx="3.5" cy="3" r="1.7"/><circle cx="12.5" cy="3" r="1.7"/><circle cx="8" cy="13" r="1.7"/><path d="M3.5 5v1q0 2 2 2h5q2 0 2-2V5M8 8v3"/></svg>10</a></span>
+            </p>
+            <p class="actions">
+              <a href="https://github.com/microsoft/EvalOpt"><svg aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
+              <a href="https://microsoft.github.io/EvalOpt/"><svg aria-hidden="true"><use href="#i-page"/></svg>Project page</a>
+            </p>
+          </div>
+        </article>
+<article class="entry entry-oss">
           <a class="oss-logo" href="https://github.com/microsoft/BizGenEval" aria-label="BizGenEval on GitHub">
             <img class="mark" src="assets/logos/bizgeneval.png" width="240" height="196" alt="">
             <span>BizGenEval</span>
@@ -210,7 +217,7 @@
             <p class="tldr">A benchmark for commercial visual content generation.</p>
             <p class="by">
               <img src="assets/logos/microsoft.svg" width="801" height="175" alt="Microsoft">
-              <span>microsoft/BizGenEval</span>
+              <span>microsoft/BizGenEval</span><span class="counters"><a href="https://github.com/microsoft/BizGenEval/stargazers" aria-label="26 stars" title="26 stars · Dec 17, 2026"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" width="16" height="16" stroke-linejoin="round" stroke-width="1.4"><path d="m8 1 2.15 4.42 4.85.71-3.5 3.42.83 4.84L8 12.1l-4.33 2.29.83-4.84L1 6.13l4.85-.71Z"/></svg>26</a><a href="https://github.com/microsoft/BizGenEval/forks" aria-label="5 forks" title="5 forks · Dec 17, 2026"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" width="16" height="16" stroke-linejoin="round" stroke-width="1.4"><circle cx="3.5" cy="3" r="1.7"/><circle cx="12.5" cy="3" r="1.7"/><circle cx="8" cy="13" r="1.7"/><path d="M3.5 5v1q0 2 2 2h5q2 0 2-2V5M8 8v3"/></svg>5</a></span>
             </p>
             <p class="actions">
               <a href="https://github.com/microsoft/BizGenEval"><svg aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
@@ -218,8 +225,8 @@
             </p>
           </div>
         </article>
+        <p class="asof">GitHub counts as of December 17, 2026.</p>
       </section>
-
       <footer class="foot">
         <span>&copy; 2026 Zezi Zeng</span>
         <span>Updated December 2026</span>
@@ -248,7 +255,5 @@
       });
     })();
   </script>
-  <!-- Visit counter (GoatCounter): no cookies, aggregate numbers only. -->
-  <script data-goatcounter="https://clarencestark.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-</body>
-</html>
+<dialog aria-label="Paper figures"><form method="dialog"><button aria-label="Close enlarged figures">Close ×</button></form><div></div></dialog>
+<script>const d=document.querySelector('dialog');d.onclick=e=>{if(e.target===d)d.close()};document.querySelectorAll('.figs a').forEach(a=>a.onclick=e=>{if(!d.showModal)return;e.preventDefault();let pics=[...a.parentNode.querySelectorAll('img')].map(i=>{let c=i.cloneNode();c.loading='eager';return c});d.querySelector('div').replaceChildren(...pics);d.showModal();d.scrollTop=0;});</script></body></html>
