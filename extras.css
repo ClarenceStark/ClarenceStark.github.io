@@ -24,3 +24,17 @@ dialog img{width:100%;height:auto;display:block;margin-top:1rem}
 .news li{grid-template-columns:5rem minmax(0,1fr);column-gap:.6rem}
 dialog{padding:.75rem}
 }
+
+/* Writing */
+.essay {display:flex; align-items:center; justify-content:space-between; gap:1.4rem; position:relative}
+.essay h3 {margin:0 0 .36rem; font-size:1.22rem}
+.essay h3 span {font:400 .95rem var(--ui); color:var(--muted); margin-left:.12em}
+.essay h3 a::after {position:absolute; inset:0; content:""}
+.essay h3 a:hover,.essay h3 a:hover span,.actions a.read-note:hover {color:var(--ink); border-color:var(--muted)}
+.essay h3 a:hover {text-decoration:underline; text-decoration-color:var(--muted)}
+.essay p {font-size:.985rem; color:var(--soft); line-height:1.6; text-wrap:pretty; max-width:49ch}
+.essay img {width:7.6rem; height:auto; flex:none; margin-right:.5rem}
+@media(prefers-color-scheme:dark){.essay img{filter:invert(1) hue-rotate(180deg)}}
+@media(max-width:640px){.essay img{display:none}.essay p{max-width:none}}
+@media(max-width:900px){.toc{display:flex;flex-wrap:wrap;gap:.2rem 1rem;padding-top:.8rem;margin-top:1.1rem;font-size:.95rem}}
+@media(max-width:450px){.toc{font-size:.825rem;justify-content:space-between;column-gap:.3rem}}
